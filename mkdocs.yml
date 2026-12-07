@@ -1,0 +1,134 @@
+site_name: The Architect's Path
+site_description: >-
+  A practical, end-to-end guide to becoming a Solution Architect and Cloud
+  Solutions Architect. Mindset and judgment first, then the technical depth,
+  including what AI changes about the job.
+site_url: https://adamwhiles.github.io/architect-path/
+repo_url: https://github.com/adamwhiles/architect-path
+repo_name: adamwhiles/architect-path
+edit_uri: edit/main/docs/
+copyright: Free to read, share and adapt. Contributions welcome.
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    logo: material/compass-outline
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - content.tabs.link
+
+extra_css:
+  - assets/extra.css
+extra_javascript:
+  - assets/extra.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Start:
+      - How to use this guide: start/how-to-use.md
+      - What architects actually do: start/the-roles.md
+      - Baseline self-assessment: start/self-assessment.md
+  - Mindset:
+      - The architect's mindset: mindset/architect-mindset.md
+      - Critical thinking: mindset/critical-thinking.md
+      - Decision making and trade-offs: mindset/decision-making.md
+      - Asking the right questions: mindset/asking-questions.md
+      - Requirements and quality attributes: mindset/requirements.md
+      - Communication and stakeholders: mindset/communication.md
+      - Imposter syndrome and confidence: mindset/imposter-syndrome.md
+  - Fundamentals:
+      - System design fundamentals: fundamentals/system-design.md
+      - Architecture styles and patterns: fundamentals/architecture-patterns.md
+      - Data architecture: fundamentals/data.md
+      - Integration, APIs and messaging: fundamentals/integration.md
+      - Networking: fundamentals/networking.md
+      - Security architecture: fundamentals/security.md
+      - Reliability and disaster recovery: fundamentals/reliability.md
+      - Operations, observability and delivery: fundamentals/operations.md
+      - Cost and FinOps: fundamentals/cost.md
+  - Cloud:
+      - Cloud foundations and the service map: cloud/foundations.md
+      - Well-Architected, adoption frameworks and landing zones: cloud/frameworks.md
+      - Compute, containers and serverless: cloud/compute.md
+      - Cloud storage and databases: cloud/storage-databases.md
+      - Cloud networking and hybrid connectivity: cloud/networking.md
+      - Cloud identity, security and governance: cloud/security-governance.md
+      - Migration and modernization: cloud/migration.md
+      - Hybrid, multi-cloud and edge: cloud/hybrid-multicloud.md
+  - AI:
+      - AI fundamentals for architects: ai/fundamentals.md
+      - Generative AI solution patterns: ai/solution-patterns.md
+      - AI risk, security and evaluation: ai/security-governance.md
+      - AI platforms, operations and cost: ai/platforms-cost.md
+      - Working with AI as an architect: ai/working-with-ai.md
+  - Practice:
+      - The engagement lifecycle: practice/engagement-lifecycle.md
+      - Deliverables and templates: practice/deliverables.md
+      - "Case study: migrating a legacy platform": practice/case-study-migration.md
+      - "Case study: designing a SaaS product": practice/case-study-saas.md
+      - "Case study: an AI knowledge assistant": practice/case-study-ai.md
+      - Certifications and study plan: practice/certifications.md
+      - Interviews: practice/interviews.md
+      - Your first 90 days: practice/first-90-days.md
+      - Capstone and readiness check: practice/capstone.md
+  - Reference:
+      - Discovery question bank: reference/question-bank.md
+      - Design review checklists: reference/checklists.md
+      - Glossary: reference/glossary.md
+      - Reading list: reference/reading-list.md
